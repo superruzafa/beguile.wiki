@@ -20,7 +20,7 @@ EndFeatureRunner
 
 ### Non-standalone
 
-In this way you can think about features as it they were C statements. You can put them inside functions and do other logic. Only requirement is that you must enclose your features between `FeatureRunnerHeader` and `FeatureRunnerFooter`:
+In this way you can think about features as it they were C statements. You can put them inside functions and do other logic. The only requirement is that you must enclose your features between `FeatureRunnerHeader` and `FeatureRunnerFooter`:
 
 ```c
 #include "beguile.h"
