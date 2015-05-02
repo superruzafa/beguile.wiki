@@ -31,7 +31,7 @@ int my_feature()
     Feature (...)
         ...
     EndFeature
-    FeatureRunnerFooter  // <- this return EXIT_SUCCESS or EXIT_FAILURE
+    FeatureRunnerFooter  // <- this returns EXIT_SUCCESS or EXIT_FAILURE
 }
 
 int main()
