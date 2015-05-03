@@ -18,7 +18,7 @@ EndFeatureRunner
 
 The function is called with two parameters:
  1. a `BeguileHookType` value for the current feature stage and
- 2. a boolean that will be true if the hook is being called in the child forked process
+ 2. a boolean that will be true if the hook is being called in the child forked process ([see sandboxed scenarios](../4-Sandboxed-scenarios-(fork-mode)))
 
 The possible hook stages are:
 
