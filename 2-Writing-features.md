@@ -79,17 +79,17 @@ Asserts allow to verify whether the behavior is the expected or not. Ideally the
 
 Beguile comes with a predefined set of asserts:
 
-| Assert                                  | What it checks                      |
-|-----------------------------------------|-------------------------------------|
-| `should_be_equal_to(x)`                 | `value == x`                        |
-| `should_be(x)`                          | Alias for `should_be_equal_to(x)`   |
-| `should_not_be_equal_to(x)`             | `value != x`                        |
-| `should_not_be(x)`                      | Alias for `shouldnt_be_equal_to(x)` |
-| `should_be_greater_than(x)`             | `value > x`                         |
-| `should_be_greater_or_equal_than(x)`    | `value >= x`                        |
-| `should_be_less_than(x)`                | `value < x`                         |
-| `should_be_less_or_equal_than(x)`       | `value <= x`                        |
-| `should_be_null`                        | `value == NULL`                     |
-| `shouldnt_be_null`                      | `value != NULL`                     |
+| Assert                                  | What it checks                        |
+|-----------------------------------------|---------------------------------------|
+| `should_be_equal_to(x)`                 | `value == x`                          |
+| `should_be(x)`                          | Alias for `should_be_equal_to(x)`     |
+| `should_not_be_equal_to(x)`             | `value != x`                          |
+| `should_not_be(x)`                      | Alias for `should_not_be_equal_to(x)` |
+| `should_be_greater_than(x)`             | `value > x`                           |
+| `should_be_greater_or_equal_than(x)`    | `value >= x`                          |
+| `should_be_less_than(x)`                | `value < x`                           |
+| `should_be_less_or_equal_than(x)`       | `value <= x`                          |
+| `should_be_null`                        | `value == NULL`                       |
+| `shouldnt_be_null`                      | `value != NULL`                       |
 
 
