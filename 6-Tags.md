@@ -1,6 +1,6 @@
-Tags allow to group and filter what features/scenarios shall be run.
+Beguile allows to run only some features or scenarios using tags.
 
-In order to use tags you must use the `tag(...)` macro just before the `Feature(...)` or `Scenario(...)` macro, defining as much tags as you want.
+To tag a feature or scenario you must use the `tag(...)` macro just before the `Feature(...)` or `Scenario(...)` macro, defining as much tags as you want.
 
 To specify the tag(s) that will be used to filter the tagged features/scenarios you must use the `beguile_enable_tag(...)`. For disable the tag(s) use `beguile_disable_tag()`.
 
@@ -17,7 +17,7 @@ Feature (...)       // <- this feature will not be executed
 EndFeature
 
 Feature (...)       // <- this feature shouldn't be executed but...
-  tag("important")
+  tag("important", "other_tag")
   Scenario (...)    // <- since this scenario is tagged with "important" it will be executed
   EndScenario
 
